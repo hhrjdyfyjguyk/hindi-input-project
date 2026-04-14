@@ -1,0 +1,270 @@
+@font-face {
+    font-family: 'Chanakya';
+    src: local('Chanakya'),
+         local('ChanakyaNormal'),
+         url('https://fonts.example.com/chanakya.woff2') format('woff2'),
+         url('https://fonts.example.com/chanakya.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans Devanagari', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #ffcc02 100%);
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Chanakya', 'Noto Sans Devanagari', serif;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+.main-content {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+h2 {
+    color: #1a365d;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    border-bottom: 3px solid #f7931e;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    color: #4a5568;
+    font-weight: 500;
+}
+
+.chanakya-input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: 'Chanakya', 'Noto Sans Devanagari', serif;
+    font-size: 18px;
+    line-height: 1.8;
+    resize: vertical;
+    min-height: 200px;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+
+.chanakya-input:focus {
+    outline: none;
+    border-color: #f7931e;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(247, 147, 30, 0.1);
+}
+
+.chanakya-input::placeholder {
+    color: #a0aec0;
+    font-family: 'Chanakya', 'Noto Sans Devanagari', serif;
+}
+
+.button-group {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(26, 54, 93, 0.3);
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #4a5568;
+}
+
+.btn-secondary:hover {
+    background: #cbd5e0;
+    transform: translateY(-2px);
+}
+
+.preview-section {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px dashed #e2e8f0;
+}
+
+.preview-label {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.chanakya-preview {
+    font-family: 'Chanakya', 'Noto Sans Devanagari', serif;
+    font-size: 22px;
+    line-height: 2;
+    min-height: 150px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    border: 2px solid #e2e8f0;
+    color: #1a365d;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.chanakya-preview:empty::before {
+    content: 'यहाँ आपका टेक्स्ट दिखाई देगा...';
+    color: #a0aec0;
+    font-style: italic;
+}
+
+.server-section {
+    grid-column: 1 / -1;
+}
+
+.server-response {
+    background: linear-gradient(135deg, #f0fff4 0%, #c6f6d5 100%);
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #38a169;
+}
+
+.response-header {
+    color: #22543d;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.chanakya-server {
+    font-family: 'Chanakya', 'Noto Sans Devanagari', serif;
+    font-size: 20px;
+    line-height: 1.8;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    color: #22543d;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    min-height: 50px;
+}
+
+.timestamp {
+    margin-top: 10px;
+    color: #276749;
+    font-size: 12px;
+    text-align: right;
+}
+
+.info-section {
+    padding: 30px;
+    background: #f7fafc;
+    border-top: 1px solid #e2e8f0;
+}
+
+.info-section h3 {
+    color: #1a365d;
+    margin-bottom: 15px;
+}
+
+.info-section ul {
+    list-style-position: inside;
+    color: #4a5568;
+}
+
+.info-section li {
+    margin-bottom: 8px;
+}
+
+#charCount {
+    color: #f7931e;
+    font-weight: 700;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease;
+}
+
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
