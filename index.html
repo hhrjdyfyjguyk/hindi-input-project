@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>चनाक्य फॉन्ट टाइपिंग एप्लिकेशन</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>चनाक्य फॉन्ट टाइपिंग</h1>
+            <p>Chanakya Font Hindi Typing Application</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>इनपुट क्षेत्र</h2>
+                <label for="hindiInput">हिंदी में टाइप करें:</label>
+                <textarea 
+                    id="hindiInput" 
+                    class="chanakya-input"
+                    placeholder="यहाँ हिंदी में टाइप करें..."
+                    rows="8"
+                ></textarea>
+                <div class="button-group">
+                    <button id="clearBtn" class="btn btn-secondary">साफ़ करें</button>
+                    <button id="submitBtn" class="btn btn-primary">सबमिट करें</button>
+                </div>
+            </div>
+
+            <div class="preview-section">
+                <h2>रीयल-टाइम प्रीव्यू</h2>
+                <div class="preview-label">Chanakya Font में प्रदर्शन:</div>
+                <div id="livePreview" class="chanakya-preview"></div>
+                
+                <div class="preview-label">आकार: <span id="charCount">0</span> वर्ण</div>
+            </div>
+
+            <div id="serverResult" class="server-section" style="display: none;">
+                <h2>सर्वर से प्रतिक्रिया</h2>
+                <div class="server-response">
+                    <div class="response-header">PHP सर्वर द्वारा संसाधित टेक्स्ट:</div>
+                    <div id="serverText" class="chanakya-server"></div>
+                    <div id="serverTimestamp" class="timestamp"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>टाइपिंग के लिए महत्वपूर्ण निर्देश:</h3>
+            <ul>
+                <li>हिंदी टाइपिंग के लिए अपना कीबोर्ड Devanagari में सेट करें</li>
+                <li>टाइप करते ही टेक्स्ट रीयल-टाइम में दाईं ओर दिखाई देगा</li>
+                <li>सबमिट बटन दबाने पर टेक्स्ट PHP सर्वर पर भेजा जाएगा</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
