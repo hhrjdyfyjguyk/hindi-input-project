@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanakya Hindi Input</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Chanakya Hindi Input</h1>
+            <p class="subtitle">Type in Hindi using Chanakya Font</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <label for="hindiInput">Enter Hindi Text:</label>
+                <textarea 
+                    id="hindiInput" 
+                    name="hindi_text" 
+                    placeholder="यहाँ हिंदी में टाइप करें... (Type Hindi here)"
+                    rows="5"
+                ></textarea>
+                <div class="char-count">
+                    <span id="charCount">0</span> characters
+                </div>
+            </section>
+
+            <section class="preview-section">
+                <label>Live Preview (Chanakya Font):</label>
+                <div id="livePreview" class="preview-box chanakya-font">
+                    <span class="placeholder">Your text will appear here...</span>
+                </div>
+            </section>
+
+            <section class="actions">
+                <button id="submitBtn" class="btn-primary">Submit to Server</button>
+                <button id="clearBtn" class="btn-secondary">Clear</button>
+            </section>
+
+            <section id="serverResponse" class="response-section hidden">
+                <label>Server Response (Chanakya Font):</label>
+                <div id="responseContent" class="preview-box chanakya-font"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by Chanakya Font | Hindi Input Application</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
