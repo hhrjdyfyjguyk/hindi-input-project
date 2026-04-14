@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chanakya Hindi Text Input</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Chanakya Hindi Text Editor</h1>
+        <p class="subtitle">Type in Hindi using Chanakya Font</p>
+        
+        <div class="input-section">
+            <label for="hindiInput">Enter Hindi Text:</label>
+            <textarea id="hindiInput" placeholder="यहाँ हिंदी में टाइप करें..." rows="6"></textarea>
+        </div>
+        
+        <div class="display-section">
+            <label>Live Preview (Chanakya Font):</label>
+            <div id="liveDisplay" class="chanakya-text"></div>
+        </div>
+        
+        <form id="textForm" action="render.php" method="POST">
+            <input type="hidden" name="hindiText" id="hiddenText">
+            <button type="submit" id="submitBtn">Submit to Server</button>
+        </form>
+        
+        <div id="serverResponse" class="response-area"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
