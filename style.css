@@ -1,0 +1,183 @@
+@font-face {
+    font-family: 'Chanakya';
+    src: url('fonts/Chanakya.ttf') format('truetype');
+    src: url('fonts/Chanakya.woff') format('woff');
+    src: url('fonts/Chanakya.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.input-section,
+.display-section {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: 'Chanakya', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+    line-height: 1.6;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+textarea::placeholder {
+    color: #aaa;
+}
+
+.display-section {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px dashed #ddd;
+}
+
+#liveDisplay {
+    min-height: 100px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    font-size: 24px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.chanakya-text {
+    font-family: 'Chanakya', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+}
+
+#liveDisplay:empty::before {
+    content: 'Your text will appear here...';
+    color: #aaa;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.response-area {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f0f7ff;
+    border-radius: 10px;
+    border: 1px solid #b3d4fc;
+    display: none;
+}
+
+.response-area.show {
+    display: block;
+}
+
+.response-area h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.response-area .server-text {
+    font-family: 'Chanakya', 'Noto Sans Devanagari', 'Mangal', sans-serif;
+    font-size: 24px;
+    color: #444;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.loading {
+    text-align: center;
+    color: #667eea;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 25px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+    
+    textarea,
+    #liveDisplay {
+        font-size: 16px;
+    }
+}
